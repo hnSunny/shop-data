@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-30 22:00",
+  "categories": [
+    { "id": "cat_drink", "name": "饮料" },
+    { "id": "cat_cig", "name": "香烟" }
+  ],
+  "goods": [
+    { "id": "g_xuebi", "name": "雪碧 500ml", "barcode": "6954767432076", "price": 3, "stock": 999, "unit": "瓶", "categoryId": "cat_drink", "image": "" },
+    { "id": "g_hongcha", "name": "康师傅冰红茶 500ml", "barcode": "6921294305012", "price": 3, "stock": 999, "unit": "瓶", "categoryId": "cat_drink", "image": "" }
+  ]
+}
