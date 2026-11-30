@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-11-30 23:04:25",
+  "version": 3,
+  "updatedAt": "2026-11-30 23:07:13",
   "note": "本机上传",
   "categories": [
     {
@@ -78,7 +78,7 @@
       "id": "mx2wf1cox4nuli",
       "name": "王老吉 310ml",
       "barcode": "6956367338680",
-      "price": 3,
+      "price": 3.5,
       "cost": 0,
       "unit": "罐",
       "categoryId": "cat_drink",
