@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "updatedAt": 1796056202931,
+  "customers": [
+    {
+      "id": "mx2y8q88ohhrpo",
+      "name": "买洋",
+      "phone": "",
+      "note": "",
+      "createdAt": 1796023873736
+    }
+  ],
+  "records": [
+    {
+      "id": "mx2y9a11tpw8vl",
+      "customerId": "mx2y8q88ohhrpo",
+      "customerName": "买洋",
+      "type": "debt",
+      "amount": 8,
+      "note": "酱油",
+      "orderNo": "",
+      "items": [],
+      "createdAt": 1795838400000
+    }
+  ],
+  "removals": []
+}

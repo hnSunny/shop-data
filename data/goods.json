@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updatedAt": "2026-11-30 23:07:13",
+  "version": 4,
+  "updatedAt": "2026-12-01 00:30:02",
   "note": "本机上传",
   "categories": [
     {
@@ -50,7 +50,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6954767432076.jpg"
     },
     {
       "id": "mx2wf1cosxtc15",
@@ -61,7 +61,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921294305012.jpg"
     },
     {
       "id": "mx2wf1co3if9ly",
@@ -72,7 +72,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6925303730574.jpg"
     },
     {
       "id": "mx2wf1cox4nuli",
@@ -83,7 +83,7 @@
       "unit": "罐",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6956367338680.jpg"
     },
     {
       "id": "mx2wf1cooz2au8",
@@ -94,7 +94,7 @@
       "unit": "罐",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6920202888883.jpg"
     },
     {
       "id": "mx2wf1cogyr0s1",
@@ -105,7 +105,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6902538004045.jpg"
     },
     {
       "id": "mx2wf1codwjqee",
@@ -116,7 +116,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168558049.jpg"
     },
     {
       "id": "mx2wf1co1tav2k",
@@ -127,7 +127,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168558022.jpg"
     },
     {
       "id": "mx2wf1coqb5sgi",
@@ -138,7 +138,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6934502301850.jpg"
     },
     {
       "id": "mx2wf1comwnjfp",
@@ -149,7 +149,7 @@
       "unit": "盒",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6907992100272.jpg"
     },
     {
       "id": "mx2wf1co4a2e0b",
@@ -160,7 +160,7 @@
       "unit": "罐",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6920584471017.jpg"
     },
     {
       "id": "mx2wf1coyf5p63",
@@ -171,7 +171,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168596348.jpg"
     },
     {
       "id": "mx2wf1co20ky9v",
@@ -182,7 +182,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168558032.jpg"
     },
     {
       "id": "mx2wf1coxegn3a",
@@ -193,7 +193,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168598427.jpg"
     },
     {
       "id": "mx2wf1cooy083t",
@@ -204,7 +204,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168598649.jpg"
     },
     {
       "id": "mx2wf1cobea9jb",
@@ -215,7 +215,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168599905.jpg"
     },
     {
       "id": "mx2wf1coew76hh",
@@ -226,7 +226,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168599882.jpg"
     },
     {
       "id": "mx2wf1covdfubd",
@@ -237,7 +237,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901347800503.jpg"
     },
     {
       "id": "mx2wf1co4pp5kl",
@@ -248,7 +248,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901347884213.jpg"
     },
     {
       "id": "mx2wf1co8ll2hd",
@@ -259,7 +259,7 @@
       "unit": "盒",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6907992100012.jpg"
     },
     {
       "id": "mx2wf1cord7cwy",
@@ -270,7 +270,7 @@
       "unit": "桶",
       "categoryId": "mx2wwbb8hfnao8",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6920208900770.jpg"
     },
     {
       "id": "mx2wf1cpcam6vq",
@@ -281,7 +281,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921294305166.jpg"
     },
     {
       "id": "mx2wf1cp95eeuy",
@@ -292,7 +292,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921294393798.jpg"
     },
     {
       "id": "mx2wf1cp55iu82",
@@ -303,7 +303,7 @@
       "unit": "罐",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901010101180.jpg"
     },
     {
       "id": "mx2wf1cpop2vr1",
@@ -314,7 +314,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901010101289.jpg"
     },
     {
       "id": "mx2wf1cpjp670t",
@@ -325,7 +325,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6940159420042.jpg"
     },
     {
       "id": "mx2wf1cpem42hk",
@@ -336,7 +336,7 @@
       "unit": "桶",
       "categoryId": "mx2wwbb8hfnao8",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6900873026661.jpg"
     },
     {
       "id": "mx2wf1cpkzouig",
@@ -347,7 +347,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028075763.jpg"
     },
     {
       "id": "mx2wf1cpxbyjft",
@@ -358,7 +358,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028193498.jpg"
     },
     {
       "id": "mx2wf1cpnegofc",
@@ -369,7 +369,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028317122.jpg"
     },
     {
       "id": "mx2wf1cpb2qqgh",
@@ -380,7 +380,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028315425.jpg"
     },
     {
       "id": "mx2wf1cpulsik4",
@@ -391,7 +391,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028315005.jpg"
     },
     {
       "id": "mx2wf1cpa7gki2",
@@ -402,7 +402,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028118187.jpg"
     },
     {
       "id": "mx2wf1cpba87y2",
@@ -413,7 +413,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028001618.jpg"
     },
     {
       "id": "mx2wf1cp80px21",
@@ -424,7 +424,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028020725.jpg"
     },
     {
       "id": "mx2wf1cpobt4y7",
@@ -435,7 +435,7 @@
       "unit": "罐",
       "categoryId": "cat_wine",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901109889081.jpg"
     },
     {
       "id": "mx2wf1cpngykh7",
@@ -446,7 +446,7 @@
       "unit": "瓶",
       "categoryId": "mx2wwbb8xp3imd",
       "stock": 998,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6902265114321.jpg"
     },
     {
       "id": "mx2wf1cpc6ye1y",
@@ -457,7 +457,7 @@
       "unit": "瓶",
       "categoryId": "mx2wwbb8xp3imd",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6902265360018.jpg"
     },
     {
       "id": "mx2wf1cpccx0gf",
@@ -468,7 +468,7 @@
       "unit": "支",
       "categoryId": "mx2wwbb86nverv",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cpccx0gf.jpg"
     },
     {
       "id": "mx2wf1cp8j3qvm",
@@ -479,7 +479,7 @@
       "unit": "瓶",
       "categoryId": "mx2wwbb8xp3imd",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6944611001008.jpg"
     },
     {
       "id": "mx2wf1cp1uenjr",
@@ -490,7 +490,7 @@
       "unit": "袋",
       "categoryId": "mx2wwbb8xp3imd",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6972378998200.jpg"
     },
     {
       "id": "mx2wf1cpfpg5ta",
@@ -534,7 +534,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028046886.jpg"
     },
     {
       "id": "mx2wf1cqrvih8l",
@@ -545,7 +545,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqrvih8l.jpg"
     },
     {
       "id": "mx2wf1cqpjrmy7",
@@ -556,7 +556,7 @@
       "unit": "件",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6902083893927.jpg"
     },
     {
       "id": "mx2wf1cq7qpr25",
@@ -567,7 +567,7 @@
       "unit": "罐",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6936685505643.jpg"
     },
     {
       "id": "mx2wf1cq6ptglw",
@@ -578,7 +578,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6950521300216.jpg"
     },
     {
       "id": "mx2wf1cqquo1qh",
@@ -589,7 +589,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6950521300476.jpg"
     },
     {
       "id": "mx2wf1cq7pyefc",
@@ -600,7 +600,7 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6950449600016.jpg"
     },
     {
       "id": "mx2wf1cqivhtuj",
@@ -611,7 +611,7 @@
       "unit": "包",
       "categoryId": "mx2wwbb8hfnao8",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6900873060061.jpg"
     },
     {
       "id": "mx2wf1cq49bd1i",
@@ -622,7 +622,7 @@
       "unit": "件",
       "categoryId": "mx2wwbb8xp3imd",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cq49bd1i.jpg"
     },
     {
       "id": "mx2wf1cq957jdu",
@@ -633,7 +633,7 @@
       "unit": "件",
       "categoryId": "mx2wwbb8xp3imd",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cq957jdu.jpg"
     },
     {
       "id": "mx2wf1cqy0cy1s",
@@ -677,7 +677,7 @@
       "unit": "件",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqzw6hck.jpg"
     },
     {
       "id": "mx2wf1cqvghzlv",
@@ -688,7 +688,7 @@
       "unit": "件",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqvghzlv.jpg"
     },
     {
       "id": "mx2wf1cq3pm85p",
@@ -699,7 +699,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028008457.jpg"
     },
     {
       "id": "mx2wf1cqqa2q7d",
@@ -710,7 +710,7 @@
       "unit": "件",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028322850.jpg"
     },
     {
       "id": "mx2wf1cqqw7shs",
@@ -721,7 +721,7 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028167062.jpg"
     },
     {
       "id": "mx2wf1cqcw51px",
@@ -754,7 +754,7 @@
       "unit": "件",
       "categoryId": "cat_snack",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6925999702015.jpg"
     },
     {
       "id": "mx2wf1cqx0m00e",
@@ -765,7 +765,7 @@
       "unit": "件",
       "categoryId": "cat_snack",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqx0m00e.jpg"
     },
     {
       "id": "mx2wf1cqktyku7",
@@ -776,7 +776,7 @@
       "unit": "斤",
       "categoryId": "mx2wwbb8xp3imd",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqktyku7.jpg"
     },
     {
       "id": "mx2wf1cqx42z7u",
@@ -820,7 +820,7 @@
       "unit": "件",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqwwxe6r.jpg"
     },
     {
       "id": "mx2wf1cqj0rdqn",
@@ -831,7 +831,7 @@
       "unit": "件",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqj0rdqn.jpg"
     },
     {
       "id": "mx2wf1cqzushwh",
@@ -842,7 +842,7 @@
       "unit": "件",
       "categoryId": "mx2wwbb86nverv",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqzushwh.jpg"
     },
     {
       "id": "mx2wf1cqh0rb34",
@@ -853,7 +853,7 @@
       "unit": "件",
       "categoryId": "mx2wwbb86nverv",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqh0rb34.jpg"
     },
     {
       "id": "mx2wf1cqtzu4oy",
@@ -864,7 +864,7 @@
       "unit": "件",
       "categoryId": "mx2wwbb86nverv",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqtzu4oy.jpg"
     },
     {
       "id": "mx2wf1cq55l26j",
@@ -908,7 +908,7 @@
       "unit": "件",
       "categoryId": "mx2wwbb8kicnj6",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cq4225z5.jpg"
     },
     {
       "id": "mx2wf1cq8tjx8s",
@@ -919,7 +919,7 @@
       "unit": "件",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6928804000016.jpg"
     },
     {
       "id": "mx2wf1cqb9f73u",
