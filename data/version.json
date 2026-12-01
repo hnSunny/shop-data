@@ -1,7 +1,7 @@
 {
-  "version": 44,
-  "versionName": "1.44",
-  "url": "https://aka.doubaocdn.com/s/X3KxXnXqAZ",
-  "notes": "通知改成顶部排队、更新横幅可直接下载、同步时间改成刚刚",
-  "updatedAt": "2026-12-02 00:12:32"
+  "version": 45,
+  "versionName": "1.45",
+  "url": "https://aka.doubaocdn.com/s/tLqaUFM62Y",
+  "notes": "发布后立刻能检测到新版本，不再等缓存",
+  "updatedAt": "2026-12-02 00:15:05"
 }
