@@ -1,7 +1,7 @@
 {
-  "version": 43,
-  "versionName": "1.43",
-  "url": "https://aka.doubaocdn.com/s/JmO58K0yd4",
-  "notes": "加了加载提示、重做了消息样式、同名和条码重复改成表单内提示",
-  "updatedAt": "2026-12-01 23:37:15"
+  "version": 44,
+  "versionName": "1.44",
+  "url": "https://aka.doubaocdn.com/s/X3KxXnXqAZ",
+  "notes": "通知改成顶部排队、更新横幅可直接下载、同步时间改成刚刚",
+  "updatedAt": "2026-12-02 00:06:54"
 }
