@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updatedAt": "2026-12-01 00:30:02",
+  "version": 5,
+  "updatedAt": "2026-12-01 23:16:10",
   "note": "本机上传",
   "categories": [
     {
@@ -1025,6 +1025,17 @@
       "name": "腊肠",
       "barcode": "",
       "price": 4,
+      "cost": 0,
+      "unit": "件",
+      "categoryId": "mx39iwsak5zcsn",
+      "stock": 999,
+      "image": ""
+    },
+    {
+      "id": "mx4trtp08p6vj1",
+      "name": "骨肉相连",
+      "barcode": "",
+      "price": 2,
       "cost": 0,
       "unit": "件",
       "categoryId": "mx39iwsak5zcsn",
