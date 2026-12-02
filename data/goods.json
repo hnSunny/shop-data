@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updatedAt": "2026-12-01 23:16:10",
+  "version": 6,
+  "updatedAt": "2026-12-02 21:08:55",
   "note": "本机上传",
   "categories": [
     {
@@ -974,7 +974,7 @@
       "unit": "件",
       "categoryId": "mx39iwsak5zcsn",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx39jemdn55rzr.png"
     },
     {
       "id": "mx39jotfdho70e",
@@ -1039,6 +1039,28 @@
       "cost": 0,
       "unit": "件",
       "categoryId": "mx39iwsak5zcsn",
+      "stock": 999,
+      "image": ""
+    },
+    {
+      "id": "mx4v4zbop9zl1c",
+      "name": "蟹柳",
+      "barcode": "",
+      "price": 2,
+      "cost": 0,
+      "unit": "件",
+      "categoryId": "mx39iwsak5zcsn",
+      "stock": 999,
+      "image": ""
+    },
+    {
+      "id": "mx5ta7lpaab035",
+      "name": "扑克牌",
+      "barcode": "",
+      "price": 3,
+      "cost": 0,
+      "unit": "副",
+      "categoryId": "mx2wwbb86nverv",
       "stock": 999,
       "image": ""
     }
