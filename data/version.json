@@ -1,14 +1,14 @@
 {
-  "version": 48,
-  "versionName": "1.48",
-  "url": "https://gcore.jsdelivr.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.48.apk",
-  "notes": "新增操作日志，能看到哪台手机改了什么",
-  "updatedAt": "2026-12-03 19:40:02",
+  "version": 49,
+  "versionName": "1.49",
+  "url": "https://gcore.jsdelivr.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.49.apk",
+  "notes": "修了发布失败的问题，安装包和版本清单一次提交",
+  "updatedAt": "2026-12-03 19:46:38",
   "urls": [
-    "https://fastly.jsdelivr.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.48.apk",
-    "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.48.apk",
-    "https://gcore.jsdelivr.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.48.apk",
-    "https://testingcf.jsdelivr.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.48.apk",
-    "https://jsdelivr.b-cdn.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.48.apk"
+    "https://fastly.jsdelivr.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.49.apk",
+    "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.49.apk",
+    "https://gcore.jsdelivr.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.49.apk",
+    "https://testingcf.jsdelivr.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.49.apk",
+    "https://jsdelivr.b-cdn.net/gh/hnSunny/shop-data@main/apk/shop-pos-1.49.apk"
   ]
 }
