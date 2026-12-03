@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "updatedAt": "2026-12-02 21:08:55",
+  "version": 7,
+  "updatedAt": "2026-12-03 20:06:46",
   "note": "本机上传",
   "categories": [
     {
@@ -985,7 +985,7 @@
       "unit": "件",
       "categoryId": "mx39iwsak5zcsn",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx39jotfdho70e.jpg"
     },
     {
       "id": "mx39k2mh515xze",
@@ -1002,7 +1002,7 @@
       "id": "mx39kdk7cexdpq",
       "name": "鸡翅",
       "barcode": "",
-      "price": 7,
+      "price": 8,
       "cost": 0,
       "unit": "件",
       "categoryId": "mx39iwsak5zcsn",
@@ -1040,7 +1040,7 @@
       "unit": "件",
       "categoryId": "mx39iwsak5zcsn",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx4trtp08p6vj1.png"
     },
     {
       "id": "mx4v4zbop9zl1c",
@@ -1051,7 +1051,7 @@
       "unit": "件",
       "categoryId": "mx39iwsak5zcsn",
       "stock": 999,
-      "image": ""
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx4v4zbop9zl1c.jpg"
     },
     {
       "id": "mx5ta7lpaab035",
@@ -1063,6 +1063,50 @@
       "categoryId": "mx2wwbb86nverv",
       "stock": 999,
       "image": ""
+    },
+    {
+      "id": "mx7i9sgi8uhfty",
+      "name": "鸡柳",
+      "barcode": "",
+      "price": 2,
+      "cost": 0,
+      "unit": "件",
+      "categoryId": "mx39iwsak5zcsn",
+      "stock": 999,
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx7i9sgi8uhfty.png"
+    },
+    {
+      "id": "mx7iabf5hrgi62",
+      "name": "小肉串",
+      "barcode": "",
+      "price": 8,
+      "cost": 0,
+      "unit": "件",
+      "categoryId": "mx39iwsak5zcsn",
+      "stock": 999,
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx7iabf5hrgi62.png"
+    },
+    {
+      "id": "mx7ianjf0w1w1c",
+      "name": "雪花鸡柳",
+      "barcode": "",
+      "price": 3,
+      "cost": 0,
+      "unit": "件",
+      "categoryId": "mx39iwsak5zcsn",
+      "stock": 999,
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx7ianjf0w1w1c.png"
+    },
+    {
+      "id": "mx7ibn83lf9wym",
+      "name": "热狗串",
+      "barcode": "",
+      "price": 3,
+      "cost": 0,
+      "unit": "件",
+      "categoryId": "mx39iwsak5zcsn",
+      "stock": 999,
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx7ibn83lf9wym.png"
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "version": 7,
+  "updatedAt": "2026-12-03 12:06:46",
+  "logs": [
+    {
+      "id": "lg-mx7ideuy3nd0",
+      "at": 1796299549306,
+      "type": "price",
+      "text": "鸡翅　7.00 → 8.00",
+      "app": "1.50",
+      "dev": {
+        "id": "dev-mx7hmt699ttt",
+        "label": "vivo V2307A",
+        "brand": "vivo",
+        "model": "V2307A"
+      },
+      "before": 7,
+      "after": 8
+    },
+    {
+      "id": "lg-mx7ibn83tiri",
+      "at": 1796299466835,
+      "type": "goods",
+      "text": "新增 热狗串　3.00",
+      "app": "1.50",
+      "dev": {
+        "id": "dev-mx7hmt699ttt",
+        "label": "vivo V2307A",
+        "brand": "vivo",
+        "model": "V2307A"
+      }
+    },
+    {
+      "id": "lg-mx7ianjfjg4x",
+      "at": 1796299420587,
+      "type": "goods",
+      "text": "新增 雪花鸡柳　3.00",
+      "app": "1.50",
+      "dev": {
+        "id": "dev-mx7hmt699ttt",
+        "label": "vivo V2307A",
+        "brand": "vivo",
+        "model": "V2307A"
+      }
+    },
+    {
+      "id": "lg-mx7iabf5fo51",
+      "at": 1796299404881,
+      "type": "goods",
+      "text": "新增 小肉串　8.00",
+      "app": "1.50",
+      "dev": {
+        "id": "dev-mx7hmt699ttt",
+        "label": "vivo V2307A",
+        "brand": "vivo",
+        "model": "V2307A"
+      }
+    },
+    {
+      "id": "lg-mx7i9sgi2ae3",
+      "at": 1796299380307,
+      "type": "goods",
+      "text": "新增 鸡柳　2.00",
+      "app": "1.50",
+      "dev": {
+        "id": "dev-mx7hmt699ttt",
+        "label": "vivo V2307A",
+        "brand": "vivo",
+        "model": "V2307A"
+      }
+    }
+  ]
+}
