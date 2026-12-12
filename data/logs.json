@@ -1,7 +1,20 @@
 {
-  "version": 7,
-  "updatedAt": "2026-12-03 12:06:46",
+  "version": 8,
+  "updatedAt": "2026-12-12 05:04:04",
   "logs": [
+    {
+      "id": "lg-mxjuuhyveh74",
+      "at": 1797046095991,
+      "type": "sync",
+      "text": "从云端同步：新增 15 件、更新 11 件",
+      "app": "1.49",
+      "dev": {
+        "id": "dev-mxjuuf5hepee",
+        "label": "红米 25060RK16C",
+        "brand": "红米",
+        "model": "25060RK16C"
+      }
+    },
     {
       "id": "lg-mx7ideuy3nd0",
       "at": 1796299549306,

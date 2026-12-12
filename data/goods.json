@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-12-03 20:06:46",
+  "version": 8,
+  "updatedAt": "2026-12-12 13:04:04",
   "note": "本机上传",
   "categories": [
     {
@@ -16,20 +16,24 @@
       "name": "酒水"
     },
     {
+      "id": "cat_sauce",
+      "name": "调味品"
+    },
+    {
+      "id": "cat_instant",
+      "name": "方便食品"
+    },
+    {
+      "id": "cat_daily",
+      "name": "日用品"
+    },
+    {
       "id": "cat_snack",
       "name": "零食"
     },
     {
-      "id": "mx2wwbb8hfnao8",
-      "name": "方便食品"
-    },
-    {
-      "id": "mx2wwbb8xp3imd",
-      "name": "调味品"
-    },
-    {
-      "id": "mx2wwbb86nverv",
-      "name": "日用品"
+      "id": "cat_fire",
+      "name": "鞭炮"
     },
     {
       "id": "mx2wwbb8kicnj6",
@@ -42,7 +46,7 @@
   ],
   "goods": [
     {
-      "id": "mx2wf1cnrqgb2d",
+      "id": "mxjuuf8ygfwxwa",
       "name": "雪碧 500ml",
       "barcode": "6954767432076",
       "price": 3,
@@ -50,21 +54,21 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6954767432076.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cosxtc15",
+      "id": "mxjuuf8ygp2ia8",
       "name": "康师傅冰红茶 500ml",
       "barcode": "6921294305012",
       "price": 3,
       "cost": 0,
       "unit": "瓶",
       "categoryId": "cat_drink",
-      "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921294305012.jpg"
+      "stock": 998,
+      "image": ""
     },
     {
-      "id": "mx2wf1co3if9ly",
+      "id": "mxjuuf8yke41dy",
       "name": "统一阿萨姆奶茶 500ml",
       "barcode": "6925303730574",
       "price": 4,
@@ -72,10 +76,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6925303730574.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cox4nuli",
+      "id": "mxjuuf8y6egjfd",
       "name": "王老吉 310ml",
       "barcode": "6956367338680",
       "price": 3.5,
@@ -83,10 +87,10 @@
       "unit": "罐",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6956367338680.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cooz2au8",
+      "id": "mxjuuf8yubm84q",
       "name": "红牛 250ml",
       "barcode": "6920202888883",
       "price": 6,
@@ -94,10 +98,10 @@
       "unit": "罐",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6920202888883.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cogyr0s1",
+      "id": "mxjuuf8yfxex32",
       "name": "脉动 青柠味 600ml",
       "barcode": "6902538004045",
       "price": 5,
@@ -105,10 +109,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6902538004045.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1codwjqee",
+      "id": "mxjuuf8ycg9xnm",
       "name": "东方树叶 茉莉花茶 500ml",
       "barcode": "6921168558049",
       "price": 5,
@@ -116,10 +120,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168558049.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1co1tav2k",
+      "id": "mxjuuf8yswpoth",
       "name": "东方树叶 红茶 500ml",
       "barcode": "6921168558022",
       "price": 5,
@@ -127,10 +131,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168558022.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1coqb5sgi",
+      "id": "mxjuuf8yng5257",
       "name": "东鹏特饮 500ml",
       "barcode": "6934502301850",
       "price": 5,
@@ -138,10 +142,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6934502301850.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1comwnjfp",
+      "id": "mxjuuf8yddqfsz",
       "name": "伊利 纯牛奶 250ml",
       "barcode": "6907992100272",
       "price": 3,
@@ -149,10 +153,10 @@
       "unit": "盒",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6907992100272.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1co4a2e0b",
+      "id": "mxjuuf8yepy2y9",
       "name": "旺仔牛奶 245ml",
       "barcode": "6920584471017",
       "price": 3,
@@ -160,10 +164,10 @@
       "unit": "罐",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6920584471017.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1coyf5p63",
+      "id": "mxjuuf8ydz70ee",
       "name": "东方树叶 青柑普洱 500ml",
       "barcode": "6921168596348",
       "price": 5,
@@ -171,10 +175,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168596348.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1co20ky9v",
+      "id": "mxjuuf8y21wjty",
       "name": "东方树叶 乌龙茶 500ml",
       "barcode": "6921168558032",
       "price": 5,
@@ -182,10 +186,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168558032.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1coxegn3a",
+      "id": "mxjuuf8ybasho0",
       "name": "东方树叶 茉莉花茶 900ml",
       "barcode": "6921168598427",
       "price": 7,
@@ -193,10 +197,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168598427.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cooy083t",
+      "id": "mxjuuf8y2e6tg4",
       "name": "东方树叶 青柑普洱 900ml",
       "barcode": "6921168598649",
       "price": 7,
@@ -204,10 +208,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168598649.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cobea9jb",
+      "id": "mxjuuf8ysydnsa",
       "name": "东方树叶 乌龙茶 900ml",
       "barcode": "6921168599905",
       "price": 7,
@@ -215,10 +219,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168599905.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1coew76hh",
+      "id": "mxjuuf8yyliv91",
       "name": "东方树叶 黑乌龙 900ml",
       "barcode": "6921168599882",
       "price": 7,
@@ -226,10 +230,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921168599882.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1covdfubd",
+      "id": "mxjuuf8yjs75l1",
       "name": "椰树矿泉水 350ml(小瓶)",
       "barcode": "6901347800503",
       "price": 1,
@@ -237,10 +241,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901347800503.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1co4pp5kl",
+      "id": "mxjuuf8ynlmmwd",
       "name": "椰树矿泉水 542ml(大瓶)",
       "barcode": "6901347884213",
       "price": 2,
@@ -248,10 +252,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901347884213.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1co8ll2hd",
+      "id": "mxjuuf8yylhzr7",
       "name": "伊利优酸乳 草莓味 250ml",
       "barcode": "6907992100012",
       "price": 2,
@@ -259,21 +263,21 @@
       "unit": "盒",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6907992100012.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cord7cwy",
+      "id": "mxjuuf8yomiy9c",
       "name": "康师傅 红烧牛肉面 经典桶 110g",
       "barcode": "6920208900770",
       "price": 5,
       "cost": 4.2,
       "unit": "桶",
-      "categoryId": "mx2wwbb8hfnao8",
+      "categoryId": "cat_instant",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6920208900770.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpcam6vq",
+      "id": "mxjuuf8ykgokdw",
       "name": "康师傅 绿茶 500ml",
       "barcode": "6921294305166",
       "price": 3,
@@ -281,10 +285,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921294305166.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cp95eeuy",
+      "id": "mxjuuf8yo2y1yf",
       "name": "康师傅 茉莉蜜茶 500ml",
       "barcode": "6921294393798",
       "price": 3,
@@ -292,10 +296,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6921294393798.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cp55iu82",
+      "id": "mxjuuf8yx1k0yy",
       "name": "健力宝 橙蜜味 330ml(经典罐)",
       "barcode": "6901010101180",
       "price": 3,
@@ -303,10 +307,10 @@
       "unit": "罐",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901010101180.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpop2vr1",
+      "id": "mxjuuf8ytbu526",
       "name": "健力宝 橙蜜味 1.25L",
       "barcode": "6901010101289",
       "price": 6,
@@ -314,10 +318,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901010101289.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpjp670t",
+      "id": "mxjuuf8y9qvis8",
       "name": "七喜 柠檬味 1.25L",
       "barcode": "6940159420042",
       "price": 6,
@@ -325,21 +329,21 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6940159420042.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpem42hk",
+      "id": "mxjuuf8y3hrfqn",
       "name": "康师傅 老坛酸菜牛肉面 桶装",
       "barcode": "6900873026661",
       "price": 5,
       "cost": 2.41,
       "unit": "桶",
-      "categoryId": "mx2wwbb8hfnao8",
+      "categoryId": "cat_instant",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6900873026661.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpkzouig",
+      "id": "mxjuuf8yv9wcns",
       "name": "中华 硬包",
       "barcode": "6901028075763",
       "price": 45,
@@ -347,10 +351,10 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028075763.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpxbyjft",
+      "id": "mxjuuf8yg5ao1d",
       "name": "芙蓉王 硬包",
       "barcode": "6901028193498",
       "price": 25,
@@ -358,10 +362,10 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028193498.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpnegofc",
+      "id": "mxjuuf8yenijfq",
       "name": "玉溪 软包",
       "barcode": "6901028317122",
       "price": 23,
@@ -369,10 +373,10 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028317122.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpb2qqgh",
+      "id": "mxjuuf8yciyk18",
       "name": "红塔山 硬经典100",
       "barcode": "6901028315425",
       "price": 12,
@@ -380,10 +384,10 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028315425.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpulsik4",
+      "id": "mxjuuf8yanhpuv",
       "name": "红塔山 白包",
       "barcode": "6901028315005",
       "price": 11,
@@ -391,10 +395,10 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028315005.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpa7gki2",
+      "id": "mxjuuf8yqg4t3h",
       "name": "利群",
       "barcode": "6901028118187",
       "price": 17,
@@ -402,10 +406,10 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028118187.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpba87y2",
+      "id": "mxjuuf8yvaqo0r",
       "name": "双喜 硬经典1906",
       "barcode": "6901028001618",
       "price": 17,
@@ -413,10 +417,10 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028001618.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cp80px21",
+      "id": "mxjuuf8yvmduwt",
       "name": "椰王 硬绿",
       "barcode": "6901028020725",
       "price": 17,
@@ -424,10 +428,10 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028020725.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpobt4y7",
+      "id": "mxjuuf8yhxm7kg",
       "name": "雪花 清爽 330ml(罐)",
       "barcode": "6901109889081",
       "price": 3,
@@ -435,98 +439,98 @@
       "unit": "罐",
       "categoryId": "cat_wine",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901109889081.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpngykh7",
+      "id": "mxjuuf8y108u3l",
       "name": "生抽 500ml",
       "barcode": "6902265114321",
       "price": 8,
       "cost": 8,
       "unit": "瓶",
-      "categoryId": "mx2wwbb8xp3imd",
+      "categoryId": "cat_sauce",
       "stock": 998,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6902265114321.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpc6ye1y",
+      "id": "mxjuuf8yfvrzzn",
       "name": "海天 蚝油 700g",
       "barcode": "6902265360018",
       "price": 8,
       "cost": 0,
       "unit": "瓶",
-      "categoryId": "mx2wwbb8xp3imd",
+      "categoryId": "cat_sauce",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6902265360018.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpccx0gf",
+      "id": "mxjuuf8yv74k8l",
       "name": "胶水",
       "barcode": "待扫实物确认",
       "price": 2,
       "cost": 0,
       "unit": "支",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cpccx0gf.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cp8j3qvm",
+      "id": "mxjuuf8y7bzjli",
       "name": "甜辣酱 300g",
       "barcode": "6944611001008",
       "price": 7,
       "cost": 7.5,
       "unit": "瓶",
-      "categoryId": "mx2wwbb8xp3imd",
+      "categoryId": "cat_sauce",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6944611001008.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cp1uenjr",
+      "id": "mxjuuf8y1ofpx2",
       "name": "盐",
       "barcode": "6972378998200",
       "price": 2,
       "cost": 1.22,
       "unit": "袋",
-      "categoryId": "mx2wwbb8xp3imd",
+      "categoryId": "cat_sauce",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6972378998200.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cpfpg5ta",
+      "id": "mxjuuf8yruqz54",
       "name": "创可贴 五个",
       "barcode": "6940756220113",
       "price": 1,
       "cost": 3.69,
       "unit": "片",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
       "image": ""
     },
     {
-      "id": "mx2wf1cpqj2ua9",
+      "id": "mxjuuf8ydgelzf",
       "name": "刀片",
       "barcode": "6900068900134",
       "price": 1,
       "cost": 0,
       "unit": "片",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
       "image": ""
     },
     {
-      "id": "mx2wf1cp30e4lf",
+      "id": "mxjuuf8yywpl8u",
       "name": "手套",
       "barcode": "6970836821053",
       "price": 2,
       "cost": 0,
       "unit": "副",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
       "image": ""
     },
     {
-      "id": "mx2wf1cp1pk23x",
+      "id": "mxjuuf8yl65sb6",
       "name": "云烟",
       "barcode": "6901028046886",
       "price": 13,
@@ -534,10 +538,10 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028046886.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqrvih8l",
+      "id": "mxjuuf8yqy3vzx",
       "name": "荷花",
       "barcode": "",
       "price": 38,
@@ -545,10 +549,10 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqrvih8l.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqpjrmy7",
+      "id": "mxjuuf8ymcm2o3",
       "name": "哇哈哈 冬瓜蜜 500ml",
       "barcode": "6902083893927",
       "price": 3,
@@ -556,10 +560,10 @@
       "unit": "件",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6902083893927.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cq7qpr25",
+      "id": "mxjuuf8y3sqoxa",
       "name": "八宝粥",
       "barcode": "6936685505643",
       "price": 3,
@@ -567,10 +571,10 @@
       "unit": "罐",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6936685505643.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cq6ptglw",
+      "id": "mxjuuf8yoco5vx",
       "name": "冰红茶",
       "barcode": "6950521300216",
       "price": 1,
@@ -578,10 +582,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6950521300216.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqquo1qh",
+      "id": "mxjuuf8yfbd344",
       "name": "冬瓜",
       "barcode": "6950521300476",
       "price": 1,
@@ -589,10 +593,10 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6950521300476.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cq7pyefc",
+      "id": "mxjuuf8yqpc742",
       "name": "奥巴牛",
       "barcode": "6950449600016",
       "price": 5,
@@ -600,43 +604,43 @@
       "unit": "瓶",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6950449600016.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqivhtuj",
+      "id": "mxjuuf8y4vckaw",
       "name": "红烧牛肉面 袋装",
       "barcode": "6900873060061",
       "price": 3,
       "cost": 0,
       "unit": "包",
-      "categoryId": "mx2wwbb8hfnao8",
+      "categoryId": "cat_instant",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6900873060061.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cq49bd1i",
+      "id": "mxjuuf8yrkecos",
       "name": "美味香",
       "barcode": "",
       "price": 5,
       "cost": 0,
       "unit": "件",
-      "categoryId": "mx2wwbb8xp3imd",
+      "categoryId": "cat_sauce",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cq49bd1i.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cq957jdu",
+      "id": "mxjuuf8yvmlz56",
       "name": "味精",
       "barcode": "",
       "price": 4,
       "cost": 0,
       "unit": "件",
-      "categoryId": "mx2wwbb8xp3imd",
+      "categoryId": "cat_sauce",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cq957jdu.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqy0cy1s",
+      "id": "mxjuuf8yoqkx3g",
       "name": "鞭炮 一千头",
       "barcode": "",
       "price": 4,
@@ -647,7 +651,7 @@
       "image": ""
     },
     {
-      "id": "mx2wf1cqghzsu3",
+      "id": "mxjuuf8yyyfru6",
       "name": "鞭炮 两千头",
       "barcode": "",
       "price": 8,
@@ -658,7 +662,7 @@
       "image": ""
     },
     {
-      "id": "mx2wf1cq4jmfau",
+      "id": "mxjuuf8yipjq3w",
       "name": "鞭炮 小包",
       "barcode": "",
       "price": 1,
@@ -669,7 +673,7 @@
       "image": ""
     },
     {
-      "id": "mx2wf1cqzw6hck",
+      "id": "mxjuuf8yfumewl",
       "name": "健力宝 一箱",
       "barcode": "",
       "price": 45,
@@ -677,10 +681,10 @@
       "unit": "件",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqzw6hck.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqvghzlv",
+      "id": "mxjuuf8yw0xqwc",
       "name": "王老吉 箱",
       "barcode": "",
       "price": 55,
@@ -688,10 +692,10 @@
       "unit": "件",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqvghzlv.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cq3pm85p",
+      "id": "mxjuuf8ylmpwon",
       "name": "双喜 细包",
       "barcode": "6901028008457",
       "price": 16,
@@ -699,10 +703,10 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028008457.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqqa2q7d",
+      "id": "mxjuuf8y1ivkpb",
       "name": "玉溪 中包",
       "barcode": "6901028322850",
       "price": 25,
@@ -710,10 +714,10 @@
       "unit": "件",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028322850.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqqw7shs",
+      "id": "mxjuuf8ytyhi3w",
       "name": "黄金叶 中包",
       "barcode": "6901028167062",
       "price": 20,
@@ -721,32 +725,32 @@
       "unit": "包",
       "categoryId": "cat_cig",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6901028167062.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqcw51px",
+      "id": "mxjuuf8y59qew5",
       "name": "打火机 防风",
       "barcode": "",
       "price": 2,
       "cost": 0,
       "unit": "件",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
       "image": ""
     },
     {
-      "id": "mx2wf1cqgzcxk9",
+      "id": "mxjuuf8y7haoyz",
       "name": "打火机",
       "barcode": "",
       "price": 1,
       "cost": 0,
       "unit": "件",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
       "image": ""
     },
     {
-      "id": "mx2wf1cqhtabnr",
+      "id": "mxjuuf8yoq6nra",
       "name": "香脆鸭掌",
       "barcode": "6925999702015",
       "price": 2,
@@ -754,10 +758,10 @@
       "unit": "件",
       "categoryId": "cat_snack",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6925999702015.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqx0m00e",
+      "id": "mxjuuf8yttqzlb",
       "name": "火腿肠",
       "barcode": "",
       "price": 1,
@@ -765,21 +769,21 @@
       "unit": "件",
       "categoryId": "cat_snack",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqx0m00e.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqktyku7",
+      "id": "mxjuuf8y3tr6fp",
       "name": "白糖 红糖 1斤",
       "barcode": "",
       "price": 5,
       "cost": 0,
       "unit": "斤",
-      "categoryId": "mx2wwbb8xp3imd",
+      "categoryId": "cat_sauce",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqktyku7.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqx42z7u",
+      "id": "mxjuuf8yly8bro",
       "name": "啤酒 330ml (件)",
       "barcode": "",
       "price": 15,
@@ -790,7 +794,7 @@
       "image": ""
     },
     {
-      "id": "mx2wf1cq7l3b1l",
+      "id": "mxjuuf8y0wdzue",
       "name": "珠江 啤酒 330ml(罐)",
       "barcode": "",
       "price": 3,
@@ -801,7 +805,7 @@
       "image": ""
     },
     {
-      "id": "mx2wf1cqeb72tn",
+      "id": "mxjuuf8y5ogl7e",
       "name": "米酒 (1.25L)",
       "barcode": "",
       "price": 13,
@@ -812,7 +816,7 @@
       "image": ""
     },
     {
-      "id": "mx2wf1cqwwxe6r",
+      "id": "mxjuuf8yif5phq",
       "name": "补水啦 555ml",
       "barcode": "",
       "price": 4,
@@ -820,10 +824,10 @@
       "unit": "件",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqwwxe6r.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqj0rdqn",
+      "id": "mxjuuf8y0jovij",
       "name": "金银花露",
       "barcode": "",
       "price": 4,
@@ -831,65 +835,65 @@
       "unit": "件",
       "categoryId": "cat_drink",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqj0rdqn.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqzushwh",
+      "id": "mxjuuf8yrmy778",
       "name": "正金软膏",
       "barcode": "",
       "price": 2,
       "cost": 0,
       "unit": "件",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqzushwh.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqh0rb34",
+      "id": "mxjuuf8ysvg3sp",
       "name": "风油精",
       "barcode": "",
       "price": 2,
       "cost": 0,
       "unit": "件",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqh0rb34.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqtzu4oy",
+      "id": "mxjuuf8ywnaebv",
       "name": "牙刷",
       "barcode": "",
       "price": 3,
       "cost": 0,
       "unit": "件",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cqtzu4oy.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cq55l26j",
+      "id": "mxjuuf8yp5h5h8",
       "name": "电池 一个",
       "barcode": "",
       "price": 1,
       "cost": 0,
       "unit": "件",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
       "image": ""
     },
     {
-      "id": "mx2wf1cq19mhhg",
+      "id": "mxjuuf8ygby396",
       "name": "蚊香",
       "barcode": "",
       "price": 4,
       "cost": 0,
       "unit": "件",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
       "image": ""
     },
     {
-      "id": "mx2wf1cqgfwx35",
+      "id": "mxjuuf8yxm9139",
       "name": "蜡烛 最小",
       "barcode": "",
       "price": 1,
@@ -900,7 +904,7 @@
       "image": ""
     },
     {
-      "id": "mx2wf1cq4225z5",
+      "id": "mxjuuf8yegrl0m",
       "name": "蜡烛 大",
       "barcode": "",
       "price": 6,
@@ -908,21 +912,21 @@
       "unit": "件",
       "categoryId": "mx2wwbb8kicnj6",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx2wf1cq4225z5.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cq8tjx8s",
+      "id": "mxjuuf8yufyrgu",
       "name": "可口可乐",
-      "barcode": "6928804000016",
+      "barcode": "",
       "price": 3,
       "cost": 0,
       "unit": "件",
-      "categoryId": "cat_drink",
+      "categoryId": "",
       "stock": 999,
-      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6928804000016.jpg"
+      "image": ""
     },
     {
-      "id": "mx2wf1cqb9f73u",
+      "id": "mxjuuf8ydqqny8",
       "name": "红布 一条",
       "barcode": "",
       "price": 1,
@@ -933,7 +937,7 @@
       "image": ""
     },
     {
-      "id": "mx2wf1cql8rlvk",
+      "id": "mxjuuf8yhivmxe",
       "name": "铃铛 一个",
       "barcode": "",
       "price": 1.5,
@@ -944,7 +948,7 @@
       "image": ""
     },
     {
-      "id": "mx2wf1cqbyq2ik",
+      "id": "mxjuuf8ys16ab5",
       "name": "红网 一张",
       "barcode": "",
       "price": 2,
@@ -955,7 +959,18 @@
       "image": ""
     },
     {
-      "id": "mx2zybtqp3zmz5",
+      "id": "mxjuuha0exwqh3",
+      "name": "可口可乐",
+      "barcode": "6928804000016",
+      "price": 3,
+      "cost": 0,
+      "unit": "件",
+      "categoryId": "cat_drink",
+      "stock": 999,
+      "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/6928804000016.jpg"
+    },
+    {
+      "id": "mxjuuha0h7bg5m",
       "name": "哇哈哈 纯净水 1.5L",
       "barcode": "6902083881412",
       "price": 3,
@@ -966,7 +981,7 @@
       "image": ""
     },
     {
-      "id": "mx39jemdn55rzr",
+      "id": "mxjuuha0rsqyl8",
       "name": "热狗",
       "barcode": "",
       "price": 2,
@@ -977,7 +992,7 @@
       "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx39jemdn55rzr.png"
     },
     {
-      "id": "mx39jotfdho70e",
+      "id": "mxjuuha0s12joj",
       "name": "蟹肉",
       "barcode": "",
       "price": 2,
@@ -988,7 +1003,7 @@
       "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx39jotfdho70e.jpg"
     },
     {
-      "id": "mx39k2mh515xze",
+      "id": "mxjuuha0in227i",
       "name": "肉肠",
       "barcode": "",
       "price": 4,
@@ -999,7 +1014,7 @@
       "image": ""
     },
     {
-      "id": "mx39kdk7cexdpq",
+      "id": "mxjuuha0rhtzkf",
       "name": "鸡翅",
       "barcode": "",
       "price": 8,
@@ -1010,7 +1025,7 @@
       "image": ""
     },
     {
-      "id": "mx39kuux014kqs",
+      "id": "mxjuuha0wwm2io",
       "name": "馒头",
       "barcode": "",
       "price": 2,
@@ -1021,7 +1036,7 @@
       "image": ""
     },
     {
-      "id": "mx39m68uwd123s",
+      "id": "mxjuuha0glek45",
       "name": "腊肠",
       "barcode": "",
       "price": 4,
@@ -1032,7 +1047,7 @@
       "image": ""
     },
     {
-      "id": "mx4trtp08p6vj1",
+      "id": "mxjuuha04s76uv",
       "name": "骨肉相连",
       "barcode": "",
       "price": 2,
@@ -1043,7 +1058,7 @@
       "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx4trtp08p6vj1.png"
     },
     {
-      "id": "mx4v4zbop9zl1c",
+      "id": "mxjuuha0texed9",
       "name": "蟹柳",
       "barcode": "",
       "price": 2,
@@ -1054,18 +1069,18 @@
       "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx4v4zbop9zl1c.jpg"
     },
     {
-      "id": "mx5ta7lpaab035",
+      "id": "mxjuuha0xk1d8v",
       "name": "扑克牌",
       "barcode": "",
       "price": 3,
       "cost": 0,
       "unit": "副",
-      "categoryId": "mx2wwbb86nverv",
+      "categoryId": "cat_daily",
       "stock": 999,
       "image": ""
     },
     {
-      "id": "mx7i9sgi8uhfty",
+      "id": "mxjuuha0xv6ww1",
       "name": "鸡柳",
       "barcode": "",
       "price": 2,
@@ -1076,7 +1091,7 @@
       "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx7i9sgi8uhfty.png"
     },
     {
-      "id": "mx7iabf5hrgi62",
+      "id": "mxjuuha0cia51m",
       "name": "小肉串",
       "barcode": "",
       "price": 8,
@@ -1087,7 +1102,7 @@
       "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx7iabf5hrgi62.png"
     },
     {
-      "id": "mx7ianjf0w1w1c",
+      "id": "mxjuuha0rj4912",
       "name": "雪花鸡柳",
       "barcode": "",
       "price": 3,
@@ -1098,7 +1113,7 @@
       "image": "https://cdn.jsdelivr.net/gh/hnSunny/shop-data@main/img/gmx7ianjf0w1w1c.png"
     },
     {
-      "id": "mx7ibn83lf9wym",
+      "id": "mxjuuha0jfeh5d",
       "name": "热狗串",
       "barcode": "",
       "price": 3,
