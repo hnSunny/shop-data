@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "updatedAt": 1797051844833,
+  "version": 9,
+  "updatedAt": 1797395230185,
   "customers": [
     {
       "id": "mx2y8q88ohhrpo",
@@ -21,6 +21,22 @@
       "orderNo": "",
       "items": [],
       "createdAt": 1795838400000
+    },
+    {
+      "id": "mxpmpeqat09qa8",
+      "customerId": "mx2y8q88ohhrpo",
+      "customerName": "买洋",
+      "type": "repay",
+      "amount": 8,
+      "note": "收款",
+      "orderNo": "",
+      "allocations": [
+        {
+          "recordId": "mx2y9a11tpw8vl",
+          "amount": 8
+        }
+      ],
+      "createdAt": 1797393600000
     }
   ],
   "removals": []

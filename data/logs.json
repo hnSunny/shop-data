@@ -1,7 +1,33 @@
 {
-  "version": 8,
-  "updatedAt": "2026-12-12 05:04:04",
+  "version": 9,
+  "updatedAt": "2026-12-16 04:27:10",
   "logs": [
+    {
+      "id": "lg-mxpmpeqbjnzt",
+      "at": 1797395218643,
+      "type": "ledger",
+      "text": "收款 买洋　¥8.00",
+      "app": "1.50",
+      "dev": {
+        "id": "dev-mx7hmt699ttt",
+        "label": "vivo V2307A",
+        "brand": "vivo",
+        "model": "V2307A"
+      }
+    },
+    {
+      "id": "lg-mxpmoud5h5ak",
+      "at": 1797395192249,
+      "type": "goods",
+      "text": "新增 汽油　15.00",
+      "app": "1.50",
+      "dev": {
+        "id": "dev-mx7hmt699ttt",
+        "label": "vivo V2307A",
+        "brand": "vivo",
+        "model": "V2307A"
+      }
+    },
     {
       "id": "lg-mxjuuhyveh74",
       "at": 1797046095991,
@@ -13,6 +39,19 @@
         "label": "红米 25060RK16C",
         "brand": "红米",
         "model": "25060RK16C"
+      }
+    },
+    {
+      "id": "lg-mx7ieudt76wg",
+      "at": 1796299616081,
+      "type": "sync",
+      "text": "上传到云端：v7 · 97 件商品、1 笔账",
+      "app": "1.50",
+      "dev": {
+        "id": "dev-mx7hmt699ttt",
+        "label": "vivo V2307A",
+        "brand": "vivo",
+        "model": "V2307A"
       }
     },
     {
